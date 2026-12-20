@@ -29,6 +29,48 @@
     .image-note { color:#c8c0ba; font-size:.9rem; }
     @media (max-width:700px) { .gallery img {height:220px;} .featured-dish img {height:250px;} }
   </style>
+
+  <style id="dulce-arte-contraste-y-brillo">
+    /* Ajuste visual: contraste alto y acentos cálidos para que todo se lea */
+    :root { color-scheme: dark; --da-gold:#ffd166; --da-pink:#ff6b8a; --da-cream:#fff7ed; --da-panel:#1b1b1f; }
+    html { scroll-behavior:smooth; }
+    body { background:#0b0b0e !important; color:var(--da-cream) !important; }
+    body, body *:not(img):not(svg):not(path) { text-shadow:none; }
+    .site-header { background:rgba(8,8,12,.97) !important; border-bottom:1px solid rgba(255,209,102,.35); box-shadow:0 8px 28px rgba(0,0,0,.35); }
+    .brand, .brand span, .nav a, .menu-toggle { color:#fff7ed !important; }
+    .nav a:hover, .nav a:focus, .text-link:hover { color:var(--da-gold) !important; }
+    .hero { background:radial-gradient(ellipse at 80% 20%,rgba(255,107,138,.18),transparent 38%), radial-gradient(ellipse at 15% 80%,rgba(255,209,102,.13),transparent 38%), #101014 !important; color:#fff7ed !important; }
+    .hero h1, .hero h2, .hero p, .hero-lead, .hero-copy, .hero-tags, .eyebrow { color:#fff7ed !important; }
+    .hero h1 { text-shadow:0 4px 24px rgba(255,107,138,.22); }
+    .eyebrow, .mini-label, .timeline-date { color:var(--da-gold) !important; }
+    .section, .intro, .education, .experience, .skills, .creations, .contact { background:#111115 !important; color:#fff7ed !important; }
+    .section:nth-of-type(even) { background:#15151a !important; }
+    .section h1, .section h2, .section h3, .section h4, .section p,
+    .intro h1, .intro h2, .intro h3, .intro p, .education h2, .education h3, .education p,
+    .experience h2, .experience h3, .experience p, .skills h2, .skills h3, .skills p,
+    .creations h2, .creations h3, .creations p, .contact h2, .contact h3, .contact p,
+    .timeline-item, .timeline-item h3, .timeline-item p, .certificate-copy, .certificate-copy * { color:#fff7ed !important; }
+    .section-sub, .privacy-note, .image-note, .photo-caption, .timeline-date { color:#d7d0c9 !important; }
+    .focus-card, .skill, .experience-card, .certificate-card, .timeline-item,
+    .contact-links a, .featured-dish, .gallery figure { background:#202026 !important; color:#fff7ed !important; border:1px solid rgba(255,209,102,.22) !important; border-radius:16px; }
+    .card-icon, .contact-icon { color:#171717 !important; background:linear-gradient(135deg,var(--da-gold),#ff9f68) !important; }
+    a, .text-link { color:#ffd166 !important; }
+    .button, .nav-cta { background:linear-gradient(135deg,#ffd166,#ff8b6a) !important; color:#171313 !important; border:0 !important; font-weight:800 !important; box-shadow:0 8px 22px rgba(255,139,106,.2); }
+    .button *, .nav-cta * { color:#171313 !important; }
+    .button-dark { background:#292930 !important; color:#fff7ed !important; border:1px solid rgba(255,209,102,.5) !important; }
+    .button-dark * { color:#fff7ed !important; }
+    .button-light { background:#fff7ed !important; color:#171313 !important; }
+    .button-light * { color:#171313 !important; }
+    .gallery img, .featured-dish img { border-radius:12px; }
+    .gallery figcaption { color:#fff7ed !important; background:rgba(10,10,12,.9) !important; padding:10px 12px; }
+    .certificate-thumb img { background:#fff !important; }
+    .contact-links a strong, .contact-links a small { color:#fff7ed !important; }
+    footer { background:#08080b !important; color:#fff7ed !important; border-top:1px solid rgba(255,209,102,.3); }
+    footer p, footer a, .footer-brand, .back-top { color:#fff7ed !important; }
+    :focus-visible { outline:3px solid var(--da-gold) !important; outline-offset:3px; }
+    @media (max-width:700px) { .nav { background:#111115 !important; } .nav a { color:#fff7ed !important; } }
+  </style>
+
 </head>
 <body>
   <header class="site-header">
